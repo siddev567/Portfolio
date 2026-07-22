@@ -60,12 +60,12 @@ a {
   justify-content: space-between;
 }
 
-.brand {
-  font-size: 1.15rem;
+.brand{
+  font-size: 1.50rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-decoration: none;
-  color: var(--text);
+  color: var(--accentg);
 }
 
 .nav-links {
