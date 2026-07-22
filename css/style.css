@@ -133,17 +133,17 @@ a {
 }
 
 .section {
-  padding: 5rem 0;
+  padding: 3rem 0;
 }
 
 .hero {
-  padding: 6rem 0 4rem;
+  padding: 3rem 0 1.5rem;
 }
 
 .hero-grid {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
-  gap: 2rem;
+  gap: 1rem;
   align-items: center;
 }
 
@@ -253,7 +253,7 @@ a {
 }
 
 .section-heading {
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
 }
 
 .section-heading h2 {
@@ -271,10 +271,14 @@ a {
 .achievements-grid,
 .contact-grid {
   display: grid;
-  gap: 1.25rem;
+  gap: 0.9rem;
 }
 
 .skills-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.achievements-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
@@ -343,36 +347,54 @@ a {
 
 .achievement-card {
   padding: 1.5rem;
+  display: grid;
+  gap: 1rem;
 }
 
 .achievement-icon {
-  font-size: 2rem;
+  font-size: 1.9rem;
 }
 
 .achievement-card h3 {
-  margin: 0.5rem 0 0.4rem;
+  margin: 0.35rem 0 0.35rem;
 }
 
 .achievement-event {
-  margin: 0 0 1rem;
+  margin: 0 0 0.9rem;
   color: var(--muted);
 }
 
 .certificate-link {
-  display: block;
+  display: inline-block;
+  max-width: 320px;
+  aspect-ratio: 16 / 9;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 16px 35px rgba(15, 23, 42, 0.08);
+  background: var(--surface);
 }
 
 .certificate-image {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 100%;
   object-fit: cover;
-  border-radius: 0.9rem;
-  border: 1px solid var(--border);
-  transition: transform 0.25s ease;
+  object-position: center;
+  border-radius: 0;
+  transition: transform 0.25s ease, filter 0.25s ease;
 }
 
 .certificate-image:hover {
-  transform: scale(1.01);
+  transform: scale(1.03);
+  filter: saturate(1.05);
+}
+
+.certificate-image.certificate-horizontal {
+  transform-origin: center;
+}
+
+.certificate-image.certificate-horizontal:hover {
+  transform: rotate(90deg) scale(1.03);
 }
 
 .contact-grid {
